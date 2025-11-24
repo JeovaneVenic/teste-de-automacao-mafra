@@ -6,5 +6,3 @@ Este projeto tem como objetivo a automação de testes end-to-end utilizando Cyp
 A automação foi desenvolvida como parte de um exercício prático, cobrindo diversos
 fluxos de navegação, formulário, autenticação e interação com a interface.
 
-Testes restantes a serem implementados
- 6, 8, 9, 10 e 15
